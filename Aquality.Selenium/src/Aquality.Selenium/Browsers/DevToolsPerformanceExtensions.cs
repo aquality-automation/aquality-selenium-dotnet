@@ -1,4 +1,4 @@
-﻿using OpenQA.Selenium.DevTools.V157.Performance;
+﻿using OpenQA.Selenium.DevTools.V158.Performance;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;

@@ -39,13 +39,13 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-	<PackageReference Include="OpenCvSharp4.official.runtime.linux-x64.slim" Version="4.13.0.20261107" />
+	<PackageReference Include="OpenCvSharp4.official.runtime.linux-x64.slim" Version="4.14.0.20261127" />
 	<PackageReference Include="OpenCvSharp4.official.runtime.ubuntu.24.04-x64.slim" Version="4.13.0.20260308" />
-	<PackageReference Include="OpenCvSharp4.runtime.linux-arm64" Version="4.13.0.20261107" />
-	<PackageReference Include="OpenCvSharp4.runtime.osx.arm64" Version="4.13.0.20261107" />
-	<PackageReference Include="OpenCvSharp4.runtime.osx.x64" Version="4.13.0.20261107" />
-	<PackageReference Include="OpenCvSharp4" Version="4.13.0.20261107" />
-	<PackageReference Include="OpenCvSharp4.runtime.win.slim" Version="4.13.0.20261107" />
+	<PackageReference Include="OpenCvSharp4.runtime.linux-arm64" Version="4.14.0.20261127" />
+	<PackageReference Include="OpenCvSharp4.runtime.osx.arm64" Version="4.14.0.20261127" />
+	<PackageReference Include="OpenCvSharp4.runtime.osx.x64" Version="4.14.0.20261127" />
+	<PackageReference Include="OpenCvSharp4" Version="4.14.0.20261127" />
+	<PackageReference Include="OpenCvSharp4.runtime.win.slim" Version="4.14.0.20261127" />
   </ItemGroup>	
 	
 </Project>
