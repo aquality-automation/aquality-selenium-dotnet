@@ -1,7 +1,7 @@
 ﻿using Aquality.Selenium.Core.Utilities;
 using OpenQA.Selenium.DevTools;
-using OpenQA.Selenium.DevTools.V157.DOM;
-using OpenQA.Selenium.DevTools.V157.Emulation;
+using OpenQA.Selenium.DevTools.V158.DOM;
+using OpenQA.Selenium.DevTools.V158.Emulation;
 using System;
 using System.Collections.Generic;
 using System.Linq;
