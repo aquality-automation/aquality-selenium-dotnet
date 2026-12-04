@@ -19,6 +19,8 @@ namespace Aquality.Selenium.Tests.Integration.TestApp.TheInternet.Forms
 
         public ILabel LastExampleLabel => ExampleLabels.Last();
 
+        public ILabel ScrollableLabel => ElementFactory.GetLabel(By.TagName("html"), "Scrollable (html)");
+
         public ILabel Footer => ElementFactory.GetLabel(By.Id("page-footer"), "Footer");
 
         public void WaitForPageToLoad()

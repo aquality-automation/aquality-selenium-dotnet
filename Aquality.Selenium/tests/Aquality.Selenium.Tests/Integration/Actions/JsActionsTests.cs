@@ -138,13 +138,14 @@ namespace Aquality.Selenium.Tests.Integration.Actions
         [Test]
         public void Should_BePossibleTo_ScrollBy()
         {
-            var point = new Point(50, 40);
-            var homeDemoSiteForm = new HomeDemoSiteForm();
-            homeDemoSiteForm.Open();
-            homeDemoSiteForm.FirstScrollableExample.JsActions.ScrollBy(point.X, point.Y);
+            var point = new Point(0, 40);
+            var infiniteScrollForm = new InfiniteScrollForm();
+            infiniteScrollForm.Open();
+            infiniteScrollForm.WaitForPageToLoad();
+            infiniteScrollForm.ScrollableLabel.JsActions.ScrollBy(point.X, point.Y);
             var currentCoordinates = AqualityServices.Browser
                 .ExecuteScriptFromFile<IList<object>>("Resources.GetScrollCoordinates.js",
-                    homeDemoSiteForm.FirstScrollableExample.GetElement()).
+                    infiniteScrollForm.ScrollableLabel.GetElement()).
                     Select(item => (int)Math.Round(double.Parse(item.ToString())))
                 .ToList();
             var actualPoint = new Point(currentCoordinates[0], currentCoordinates[1]);
